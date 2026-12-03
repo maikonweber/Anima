@@ -26,6 +26,7 @@ export const PUBLIC_PATHS = [
   "/faq",
   "/psychologists",
   "/resources",
+  "/roda-das-emocoes",
   "/contact",
   "/privacy",
   "/terms",

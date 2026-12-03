@@ -22,6 +22,7 @@ const MARKETING_PATHS: {
   { path: "/faq", changeFrequency: "weekly", priority: 0.88 },
   { path: "/blog", changeFrequency: "weekly", priority: 0.78 },
   { path: "/resources", changeFrequency: "monthly", priority: 0.72 },
+  { path: "/roda-das-emocoes", changeFrequency: "monthly", priority: 0.74 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.55 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.4 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.4 },

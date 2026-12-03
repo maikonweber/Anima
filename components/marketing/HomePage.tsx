@@ -18,6 +18,7 @@ import {
   localizedAuthCheckoutHref,
 } from "@/lib/subscription/acquisition";
 import { HomeTestimonialsSection } from "@/components/marketing/HomeTestimonialsSection";
+import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
 
 function getHomeDictionary(locale: Locale): HomeDictionary {
   if (locale === "en") return homeEn as HomeDictionary;
@@ -480,6 +481,9 @@ export function HomePage({ locale }: { locale: Locale }) {
             </Link>
             <Link href={localizedPath(locale, "/blog")} prefetch={false} className="hover:text-[var(--home-accent)]">
               {t.footer.blog}
+            </Link>
+            <Link href={localizedPath(locale, EMOTION_WHEEL_PATH)} prefetch={false} className="hover:text-[var(--home-accent)]">
+              {getEmotionWheelCopy(locale).footerLink}
             </Link>
             <Link href={localizedPath(locale, "/privacy")} prefetch={false} className="hover:text-[var(--home-accent)]">
               {t.footer.privacy}

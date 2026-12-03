@@ -6,6 +6,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { DEFAULT_LOCALE, localizedPath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { clinicAppEntryHref } from "@/lib/subscription/acquisition";
+import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
 
 interface MarketingChromeProps {
   children: ReactNode;
@@ -74,6 +75,12 @@ export function MarketingChrome({
             className="hover:text-[var(--home-accent)]"
           >
             {footer.resources}
+          </Link>
+          <Link
+            href={localizedPath(locale, EMOTION_WHEEL_PATH)}
+            className="hover:text-[var(--home-accent)]"
+          >
+            {getEmotionWheelCopy(locale).footerLink}
           </Link>
         </div>
         <p className="max-w-xl mx-auto leading-relaxed">{footer.disclaimer}</p>
