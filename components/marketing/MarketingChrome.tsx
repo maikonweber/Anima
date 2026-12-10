@@ -7,6 +7,7 @@ import { DEFAULT_LOCALE, localizedPath } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { clinicAppEntryHref } from "@/lib/subscription/acquisition";
 import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
+import { ANXIETY_CHECK_PATH, getAnxietyCheckCopy } from "@/lib/anxiety-check/data";
 
 interface MarketingChromeProps {
   children: ReactNode;
@@ -81,6 +82,12 @@ export function MarketingChrome({
             className="hover:text-[var(--home-accent)]"
           >
             {getEmotionWheelCopy(locale).footerLink}
+          </Link>
+          <Link
+            href={localizedPath(locale, ANXIETY_CHECK_PATH)}
+            className="hover:text-[var(--home-accent)]"
+          >
+            {getAnxietyCheckCopy(locale).footerLink}
           </Link>
         </div>
         <p className="max-w-xl mx-auto leading-relaxed">{footer.disclaimer}</p>

@@ -9,6 +9,7 @@ import { useCrisisResources } from "@/hooks/use-crisis-resources";
 import { useMyOrganizations } from "@/hooks/use-organizations";
 import { useLocale } from "@/lib/i18n/locale-provider";
 import { getProductDictionary } from "@/lib/i18n/product-dictionary";
+import { getAnxietyCheckCopy } from "@/lib/anxiety-check/data";
 
 export default function PatientCrisisResourcesPage() {
   const { locale, localizedHref } = useLocale();
@@ -54,6 +55,12 @@ export default function PatientCrisisResourcesPage() {
           className="mb-6 inline-flex items-center gap-2 rounded-full border border-anima-violet/30 bg-anima-violet/[0.06] px-4 py-2 text-sm font-medium text-anima-violet hover:bg-anima-violet/[0.12] transition-colors"
         >
           {t.nav.calm}: respiração e aterramento →
+        </Link>
+        <Link
+          href={localizedHref("/teste-de-ansiedade")}
+          className="mb-6 ml-2 inline-flex items-center gap-2 rounded-full border border-foreground/15 px-4 py-2 text-sm font-medium text-foreground/70 hover:bg-foreground/[0.04] transition-colors"
+        >
+          {getAnxietyCheckCopy(locale).footerLink} (GAD-7) →
         </Link>
 
         {orgsLoading && (

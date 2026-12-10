@@ -27,6 +27,7 @@ export const PUBLIC_PATHS = [
   "/psychologists",
   "/resources",
   "/roda-das-emocoes",
+  "/teste-de-ansiedade",
   "/contact",
   "/privacy",
   "/terms",

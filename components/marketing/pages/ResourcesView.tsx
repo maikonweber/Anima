@@ -6,6 +6,7 @@ import { MarketingChrome } from "@/components/marketing/MarketingChrome";
 import { getPostsByLocale } from "@/lib/seo/posts";
 import { blogPath } from "@/lib/seo/i18n";
 import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
+import { ANXIETY_CHECK_PATH, getAnxietyCheckCopy } from "@/lib/anxiety-check/data";
 
 export function ResourcesView({ locale }: { locale: Locale }) {
   const t = getDictionary(locale).resources;
@@ -90,6 +91,12 @@ export function ResourcesView({ locale }: { locale: Locale }) {
             className="hover:underline"
           >
             {getEmotionWheelCopy(locale).footerLink}
+          </Link>
+          <Link
+            href={localizedPath(locale, ANXIETY_CHECK_PATH)}
+            className="hover:underline"
+          >
+            {getAnxietyCheckCopy(locale).footerLink}
           </Link>
           <Link
             href={localizedPath(locale, "/psychologists")}

@@ -28,6 +28,8 @@ const ADSENSE_BLOCKED_PREFIXES = [
   "/care-invite",
   "/patient-invite",
   "/org-invite",
+  // Autoavaliação de saúde mental: sem anúncios ao lado de resultados sensíveis.
+  "/teste-de-ansiedade",
 ] as const;
 
 export function isAdSensePublicPath(pathname: string): boolean {
