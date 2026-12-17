@@ -7,6 +7,7 @@ import { getPostsByLocale } from "@/lib/seo/posts";
 import { blogPath } from "@/lib/seo/i18n";
 import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
 import { ANXIETY_CHECK_PATH, getAnxietyCheckCopy } from "@/lib/anxiety-check/data";
+import { DEPRESSION_CHECK_PATH, getDepressionCheckCopy } from "@/lib/depression-check/data";
 
 export function ResourcesView({ locale }: { locale: Locale }) {
   const t = getDictionary(locale).resources;
@@ -97,6 +98,12 @@ export function ResourcesView({ locale }: { locale: Locale }) {
             className="hover:underline"
           >
             {getAnxietyCheckCopy(locale).footerLink}
+          </Link>
+          <Link
+            href={localizedPath(locale, DEPRESSION_CHECK_PATH)}
+            className="hover:underline"
+          >
+            {getDepressionCheckCopy(locale).footerLink}
           </Link>
           <Link
             href={localizedPath(locale, "/psychologists")}

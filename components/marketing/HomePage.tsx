@@ -20,6 +20,7 @@ import {
 import { HomeTestimonialsSection } from "@/components/marketing/HomeTestimonialsSection";
 import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
 import { ANXIETY_CHECK_PATH, getAnxietyCheckCopy } from "@/lib/anxiety-check/data";
+import { DEPRESSION_CHECK_PATH, getDepressionCheckCopy } from "@/lib/depression-check/data";
 
 function getHomeDictionary(locale: Locale): HomeDictionary {
   if (locale === "en") return homeEn as HomeDictionary;
@@ -488,6 +489,9 @@ export function HomePage({ locale }: { locale: Locale }) {
             </Link>
             <Link href={localizedPath(locale, ANXIETY_CHECK_PATH)} prefetch={false} className="hover:text-[var(--home-accent)]">
               {getAnxietyCheckCopy(locale).footerLink}
+            </Link>
+            <Link href={localizedPath(locale, DEPRESSION_CHECK_PATH)} prefetch={false} className="hover:text-[var(--home-accent)]">
+              {getDepressionCheckCopy(locale).footerLink}
             </Link>
             <Link href={localizedPath(locale, "/privacy")} prefetch={false} className="hover:text-[var(--home-accent)]">
               {t.footer.privacy}

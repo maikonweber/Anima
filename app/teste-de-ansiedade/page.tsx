@@ -15,6 +15,7 @@ import {
   getAnxietyCheckCopy,
 } from "@/lib/anxiety-check/data";
 import { EMOTION_WHEEL_PATH, getEmotionWheelCopy } from "@/lib/emotion-wheel/data";
+import { DEPRESSION_CHECK_PATH, getDepressionCheckCopy } from "@/lib/depression-check/data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
@@ -129,6 +130,9 @@ export default async function AnxietyCheckPage() {
           </section>
 
           <nav className="flex flex-wrap gap-4 text-sm font-medium text-anima-violet">
+            <Link href={localizedPath(locale, DEPRESSION_CHECK_PATH)} className="hover:underline">
+              {getDepressionCheckCopy(locale).footerLink} (PHQ-9)
+            </Link>
             <Link href={localizedPath(locale, EMOTION_WHEEL_PATH)} className="hover:underline">
               {getEmotionWheelCopy(locale).footerLink}
             </Link>

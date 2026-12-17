@@ -30,6 +30,7 @@ const ADSENSE_BLOCKED_PREFIXES = [
   "/org-invite",
   // Autoavaliação de saúde mental: sem anúncios ao lado de resultados sensíveis.
   "/teste-de-ansiedade",
+  "/teste-de-depressao",
 ] as const;
 
 export function isAdSensePublicPath(pathname: string): boolean {
